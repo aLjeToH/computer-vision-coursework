@@ -1,0 +1,10 @@
+# Datasets, models and Colab artefacts
+Dataset/
+All_lab/
+*.keras
+*.h5
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
